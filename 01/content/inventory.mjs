@@ -1,0 +1,68 @@
+// Line references anchor each entry to the supplied Notion export.
+export const sections = {
+  start: [
+    { id: "why", title: "Why this library was created", lines: [18, 31], variant: "intro" },
+    { id: "digital-empire-pack", title: "What is Digital Empire Pack?", lines: [43, 83], indent: true },
+    { id: "where-to-start", title: "Where should you start?", lines: [92, 203], indent: true },
+    { id: "pricing", title: "Recommended pricing strategy", lines: [209, 293], indent: true },
+    { id: "selling-platforms", title: "Where should you sell?", lines: [578, 747], indent: true },
+    { id: "selling-guide", title: "Selling digital products step by step", lines: [757, 981], indent: true },
+    { id: "extra-tips", title: "Extra tips for selling digital products", lines: [989, 1126], indent: true },
+  ],
+  roadmap: [
+    { id: "getting-started", title: "Your first seven days", lines: [302, 314], indent: true },
+    { id: "day-1", title: "Explore Opportunities", day: "Day 1", lines: [320, 346], indent: true },
+    { id: "day-2", title: "Make It Yours", day: "Day 2", lines: [352, 370], indent: true },
+    { id: "day-3", title: "Build Your Store", day: "Day 3", lines: [376, 390], indent: true },
+    { id: "day-4-5", title: "Get Your First Visitors", day: "Days 4–5", lines: [396, 428], indent: true },
+    { id: "day-6-7", title: "Learn From the Market", day: "Days 6–7", lines: [434, 448], indent: true },
+    { id: "what-next", title: "What can happen next?", lines: [454, 468], indent: true },
+    { id: "remember", title: "Remember", lines: [474, 502], indent: true },
+  ],
+  licensing: [
+    { id: "important-notes", title: "Important notes", lines: [1371, 1374], variant: "intro" },
+    { id: "about-masterkit", title: "About Digital Licence Masterkit Bundle", lines: [1390, 1399] },
+    { id: "license-status", title: "License status", lines: [1405, 1411] },
+    { id: "disclaimer", title: "Disclaimer & contact", lines: [511, 565], indent: true },
+    { id: "dashboard-tip", title: "Keep your dashboard handy", lines: [1417, 1419] },
+    { id: "thank-you", title: "A note from ProfitNetwork", lines: [1425, 1426] },
+  ],
+};
+
+export const guideImages = {
+  "image.png": ["gumroad", "Gumroad logo"],
+  "1778061f-abf7-4dbb-8d4f-056dd7b97f8a.png": ["lemon-squeezy", "Lemon Squeezy logo"],
+  "6e31d007-73e2-40f3-a3ae-b51c0e308eb7.png": ["payhip", "Payhip logo"],
+  "fe3e6526-cff7-45dc-a320-1862ac1780d6.png": ["systeme-io", "Systeme.io logo"],
+};
+
+export const resources = [
+  { id: "digital-product-university", title: "Digital Product University - 25 Lessons", category: "Courses", type: "Course", group: "university", link: 1148, image: "Save_time_for_(8).png", lines: [1139, 1145], quoted: true, description: "Learn how to find winning products, customize them, build your brand, create high-converting offers, and start selling with confidence." },
+  { id: "ultimate-pdf-ready-to-resell", title: "Ultimate PDF Ready to Resell", category: "Ready-to-Sell Products", type: "PDF Collection", group: "library", link: 1154, image: "11.png", lines: [1157, 1161], description: "Access a curated collection of PDF resources containing digital products, Canva templates, editable assets, and downloadable files." },
+  { id: "global-digital-products", title: "Global Digital Products", category: "Ready-to-Sell Products", type: "Product Collection", group: "library", link: 1167, image: "12.png", lines: [1170, 1174], description: "Explore eBooks, templates, business resources, and ready-to-sell assets across a range of niches.", note: "The source lists several different totals for its digital assets. Confirm the scope and applicable licenses in the linked collection." },
+  { id: "special-edition-digital-products", title: "300+ Special Edition Digital Products", category: "Templates & Creative Assets", type: "Product Collection", group: "library", link: 1180, image: "13.png", lines: [1183, 1185], description: "From Canva templates and Notion systems to social media assets and creative resources." },
+  { id: "business-creator-resources", title: "45+ Business & Creator Resources", category: "Templates & Creative Assets", type: "Resource Database", group: "library", link: 1191, image: "14.png", lines: [1193, 1199], description: "Browse a categorized English digital product library and find assets for the niche you want to sell in." },
+  { id: "digital-products-seller-swipe-file", title: "The Ultimate Digital Products Seller Swipe File", category: "Marketing Assets", type: "Swipe File", group: "library", link: 1205, image: "15.png", lines: [1207, 1215], description: "Digital product ad ideas, an e-commerce website checklist, and resources for your business." },
+  { id: "planner-template-hub", title: "Planner & Template Hub Collections", category: "Templates & Creative Assets", type: "Template Collection", group: "library", link: 1221, image: "16.png", lines: [1223, 1226], description: "Digital planners, printable templates, journals, productivity tools, and ready-to-use resources." },
+  { id: "digital-product-ideas", title: "1372 Digital Product Ideas (15+ Niches)", category: "Product Research", type: "Idea Library", group: "bonus", link: 1234, image: "17.png", lines: [1237, 1245], description: "Get inspired by a collection of ready-to-use digital product ideas across 15+ niches." },
+  { id: "ai-ebook-generator", title: "AI-Powered eBook Generator: From Brainstorming to Finished eBook", category: "AI Tools", type: "AI App", group: "bonus", tool: true, link: 1251, image: "19.png", lines: [1253, 1258], description: "Describe your idea to generate a well-structured ebook with chapters, content flow, and ready-to-edit sections." },
+  { id: "digital-product-ideator", title: "Digital Product Ideator: Find Your Next Best-Selling Digital Product", category: "AI Tools", type: "AI App", group: "bonus", tool: true, link: 1265, image: "20.png", lines: [1268, 1273], description: "Discover digital product ideas based on your niche, target audience, and current market trends." },
+  { id: "marketing-power-kit", title: "Digital Reseller & Marketing Power Kit 2026", category: "Marketing Assets", type: "Spreadsheet", group: "bonus", tool: true, link: 1280, image: "Save_time_for_(9)_(1).png", lines: [1282, 1287], description: "Creative templates, hooks, copywriting scripts, pricing calculators, content planners, and campaign planning tools." },
+  { id: "book-title-generator", title: "Book Title Generator: From Title to Sales", category: "AI Tools", type: "AI App", group: "bonus", tool: true, link: 1294, image: "21.png", lines: [1297, 1302], description: "Brainstorm titles based on your topic, audience, and niche for ebooks, lead magnets, workbooks, and digital guides." },
+  { id: "marketing-sales-ebooks", title: "24 Digital Marketing & Sales Ebooks", category: "Ebooks & Guides", type: "Ebook Collection", group: "bonus", link: 1309, image: "Digital_Product_(2).png", lines: [1312, 1315], description: "Ebooks covering digital marketing, paid ads, funnels, persuasion, product research, and faceless business strategies.", note: "The source description mentions eight ebooks. The supplied gallery below contains 24 listings." },
+  { id: "etsy-pinterest-masterclass", title: "Etsy & Pinterest Masterclass Mastery Framework 2026 Updated", category: "Ebooks & Guides", type: "Training Guide", group: "bonus", link: 1321, image: "Save_time_for_(5).png", lines: [1324, 1327], description: "Learn Etsy SEO, keyword research, listing optimization, Pinterest marketing, and practical strategies for growing a digital product business." },
+  { id: "threads-growth-ebook", title: "Threads Growth E-Book", category: "Ebooks & Guides", type: "Ebook", group: "bonus", link: 1333, image: "Save_time_for_(11).png", lines: [1335, 1338], description: "Build a Threads account from the ground up with guidance on niche selection, profile optimization, content, engagement, and monetization." },
+  { id: "world-ebooks-library", title: "43 Million World E-Books Library: Famous Titles to Everyday Guides", category: "Ebooks & Guides", type: "External Catalog", group: "bonus", link: 1344, alternateLink: 1351, image: "Digital_Product_(5).png", lines: [1346, 1349], held: "The export claims access to famous titles through an external catalog, but provides no rights documentation or item-level provenance." },
+  { id: "bonus-content", title: "Bonus Content", category: "Bonus Collections", type: "Resource Collection", group: "bonus", link: 1355, lines: [1357, 1359], description: "Additional ready-to-use assets to help you save time, create faster, and expand your digital business." },
+  { id: "faq-license-terms", title: "FAQ & License Terms", category: "Licensing", type: "License Guide", group: "licensing", link: 1363, lines: [1365, 1365], description: "Review U-PLR, PLR, MRR, RR, Commercial Use, and Personal Use terms before using or reselling an asset." },
+  { id: "digital-licence-masterkit", title: "Digital Licence Masterkit V2.0", category: "Licensing", type: "License Documents", group: "licensing", link: 1382, lines: [1380, 1380], description: "Access the license documents for usage and distribution rights in the bundle." },
+  { id: "editable-canva-license", title: "Editable Canva License", category: "Licensing", type: "Editable Template", group: "licensing", link: 1384, description: "Open the editable license template supplied with the Masterkit." },
+  { id: "sell-faster-guide", title: "10 Steps to Sell Digital Products Faster", category: "Ebooks & Guides", type: "PDF Guide", group: "guide", link: 790, label: "Open Guide", description: "Choose a niche, package products, improve copy, and launch with organic marketing.", anchor: "selling-fundamentals" },
+  { id: "etsy-pinterest-selling-guide", title: "Mastering Etsy & Pinterest: Complete Digital Product Selling Guide", category: "Ebooks & Guides", type: "PDF Guide", group: "guide", link: 851, label: "Open Guide", description: "Etsy shop setup, listing SEO, and Pinterest content and growth strategies.", anchor: "store-setup" },
+  { id: "product-name-ideas", title: "Product Name Ideas", category: "Marketing Assets", type: "Spreadsheet", group: "guide", link: 893, description: "Marketing Kit worksheet for naming products.", anchor: "marketing-kit", kit: true },
+  { id: "product-descriptions", title: "Product Descriptions", category: "Marketing Assets", type: "Spreadsheet", group: "guide", link: 895, description: "Marketing Kit worksheet for writing product descriptions.", anchor: "marketing-kit", kit: true },
+  { id: "product-mockups", title: "Product Mockups & Thumbnails", category: "Marketing Assets", type: "Spreadsheet", group: "guide", link: 897, description: "Marketing Kit worksheet for product visuals.", anchor: "marketing-kit", kit: true },
+  { id: "ad-copy-examples", title: "Ad Copy Examples", category: "Marketing Assets", type: "Spreadsheet", group: "guide", link: 899, description: "Copy examples for digital product advertising.", anchor: "marketing-kit", kit: true },
+  { id: "content-calendar", title: "Content Ideas & Content Calendar", category: "Marketing Assets", type: "Spreadsheet", group: "guide", link: 901, description: "Marketing Kit worksheet for planning promotional content.", anchor: "marketing-kit", kit: true },
+  { id: "meta-ads-course", title: "Meta Ads Mastery Course", category: "Courses", type: "Course Folder", group: "guide", link: 947, held: "The external folder has no named provider, author, or course-specific rights in the export." },
+];
